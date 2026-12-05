@@ -52,7 +52,3 @@ Validation loss was best at step 2500 (1.47) and went up to 1.53 by step 5000, s
 The text looks like a play, but the meaning is often unclear.
 
 The training code and experiments are in [the notebook](notebooks/small_gpt_from_scratch.ipynb).
-
-## Credit
-
-Started from a guided exercise in CS 310 at Bellevue College. I used AI tools while working on it.
